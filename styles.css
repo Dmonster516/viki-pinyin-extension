@@ -1,0 +1,15 @@
+/* Styles for Netflix Pinyin Overlay Extension */
+
+.pinyin-overlay {
+  /* Styles are applied inline via JavaScript for dynamic positioning */
+  /* This file can be used for additional global styles if needed */
+}
+
+/* Ensure pinyin overlays don't interfere with Netflix UI */
+.pinyin-overlay {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+

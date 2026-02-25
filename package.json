@@ -1,0 +1,23 @@
+{
+  "name": "viki-pinyin-extension",
+  "version": "1.0.0",
+  "description": "Browser extension to overlay pinyin subtitles on Viki",
+  "scripts": {
+    "setup": "./setup.sh"
+  },
+  "keywords": [
+    "viki",
+    "pinyin",
+    "subtitles",
+    "chinese",
+    "browser-extension",
+    "asian-drama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
+
